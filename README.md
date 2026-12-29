@@ -2,6 +2,8 @@
 
 **StudyFlow** is a lightweight, client-side student task and study planner built with vanilla HTML, CSS, and JavaScript. It helps students organize assignments, run focused Pomodoro sessions, track exam countdowns, plan a weekly study timetable, and back up their data—all stored automatically in the browser with no backend or setup required.
 
+**Live Demo:** [https://student-task-and-study-planner.vercel.app/](https://student-task-and-study-planner.vercel.app/)
+
 ## Features
 
 - **Task Management & Summary Dashboard**
